@@ -1,0 +1,190 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+
+}
+
+@font-face {
+    font-family: banner;
+    src: url(font/banner/Veles-Bold_0_9_2.otf);
+}
+
+@font-face {
+    font-family: title_font;
+    src: url(font/h1/Yeast\ 22\ Regular.otf);
+}
+
+body {
+    background-color: #432010;
+    color: #432010;
+    max-height: 100vh;
+    /* background-image: url(img/zerna.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: top center; */
+}
+
+.wrapper {
+    width: 90%;
+    max-width: 1200px;
+    margin-top: 200px;
+    margin-left: auto;
+    margin-right: auto;
+  
+}
+
+header {
+    background-color: #fff;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 8vh;
+    border-radius: 20px 20px 0 0;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    position: relative;
+    z-index: 10;
+}
+
+.head__logo {
+    padding-left: 5vh;
+    font-family: banner, serif;
+    cursor: pointer;
+    font-size: 14pt;
+    font-weight: 500;
+}
+
+.head__button {
+    padding-right: 5vh;
+}
+
+#button {
+    height: 50px;
+    width: 115px;
+    background-color: #432010;
+    color: #fff;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 17px;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    text-decoration: none;
+    gap: 10vh;
+    list-style-type: none;
+    font-size: 3vh;
+    cursor: pointer;
+}
+
+main {
+    background-color: #fff;
+    position: relative;
+    z-index: 5;
+    min-height: 70vh;
+}
+
+.main__title {
+    font-family: title_font, serif;
+    font-size: 2rem;
+    line-height: 1.1;
+    letter-spacing: 3pt;
+    padding: 100px 500px 30px 50px;
+}
+
+
+
+p {
+    height: 200px;
+    width: 630px;
+    font-size: 16pt;
+    padding: 10px 50px 50px 50px;
+}
+
+.main_button {
+    padding: 0px 500px 50px 50px;
+    position: relative;
+}
+
+#Order {
+    height: 50px;
+    width: 170px;
+    background-color: #432010;
+    color: #fff;
+    border-radius: 35px;
+    cursor: pointer;
+    font-size: 17px;
+    position: absolute;
+    bottom: 60px;
+}
+
+.main_image {
+    
+}
+
+.coffe {
+    position: relative;
+    height: 550px;
+    display: block;
+    position: absolute;
+    left: 580px;
+    bottom: 60px;
+    z-index: 1;
+}
+
+.coffe_text {
+    position: absolute;
+    z-index: 0;
+    font-family: title_font, serif;
+    font-size: 118pt;
+    bottom: 60px;
+    left: 800px;
+    color: #d9d2cf;
+    border: none;
+}
+
+aside {
+    position: relative;
+    font-size: 36pt;
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+    font-weight: 900;
+    margin-left: 50px;
+}
+
+.stat1 .stat2 .stat3 {
+    color: #432010;
+    position: absolute;
+}
+
+.stat1::after {
+    content: "Reviews";
+    font-size: 16pt;
+    font-weight: 300;
+    display: block;
+}
+
+.stat2::after {
+    content: "Best Sell";
+    font-size: 16pt;
+    font-weight: 300;
+    display: block;
+}
+
+.stat3::after {
+    content: "Menu";
+    font-size: 16pt;
+    font-weight: 300;
+    display: block;
+    padding-left: 27px;
+}
+
+.plus {
+    color: gold;
+}
