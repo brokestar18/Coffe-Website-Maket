@@ -85,6 +85,10 @@ ul {
     flex-wrap: wrap;
 }
 
+li:hover {
+    opacity: 0.5;
+}
+
 main {
     background-color: #fff;
     position: relative;
@@ -228,4 +232,14 @@ aside {
 
 }
 
+@media (max-width: 1187px) {
 
+    .coffe {
+    height: auto;
+    width: 420px;
+    
+}
+.coffe_text {     
+font-size: 96pt;
+
+}
