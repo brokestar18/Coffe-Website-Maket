@@ -35,7 +35,7 @@ body {
     margin-left: auto;
     margin-right: auto;
     position: relative;
-  
+    overflow: hidden;
 }
 
 header {
@@ -227,4 +227,5 @@ aside {
 }
 
 }
+
 
