@@ -34,6 +34,7 @@ body {
     margin-top: 200px;
     margin-left: auto;
     margin-right: auto;
+    position: relative;
   
 }
 
@@ -48,6 +49,7 @@ header {
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
     position: relative;
     z-index: 10;
+    max-width: 100%;
 }
 
 .head__logo {
@@ -76,10 +78,11 @@ ul {
     display: flex;
     flex-direction: row;
     text-decoration: none;
-    gap: 10vh;
+    gap: 4rem;
     list-style-type: none;
     font-size: 3vh;
     cursor: pointer;
+    flex-wrap: wrap;
 }
 
 main {
@@ -94,21 +97,30 @@ main {
     font-size: 2rem;
     line-height: 1.1;
     letter-spacing: 3pt;
-    padding: 100px 500px 30px 50px;
+    position: absolute;
+    left: 5%;
+    bottom: 60%;
 }
 
-
+.main__text {
+    position: absolute;
+    height: 200px;
+    width: 500px;
+    left: 5%;
+    bottom: 26%;
+    font-size: 16pt;
+}
 
 p {
-    height: 200px;
-    width: 630px;
-    font-size: 16pt;
-    padding: 10px 50px 50px 50px;
+    
+   
+    
 }
 
 .main_button {
-    padding: 0px 500px 50px 50px;
-    position: relative;
+    position: absolute;
+    bottom: 20%;
+    left: 6%;
 }
 
 #Order {
@@ -124,16 +136,19 @@ p {
 }
 
 .main_image {
-    
+    position: absolute;
+    right: 5%;
+    bottom: 11%;
 }
 
 .coffe {
-    position: relative;
-    height: 550px;
-    display: block;
     position: absolute;
-    left: 580px;
-    bottom: 60px;
+    position: relative; 
+    max-height: 550px;
+    max-width: 100%;
+    display: block;
+    
+    
     z-index: 1;
 }
 
@@ -142,20 +157,23 @@ p {
     z-index: 0;
     font-family: title_font, serif;
     font-size: 118pt;
-    bottom: 60px;
-    left: 800px;
+    bottom: 9%;
+    right: 3%;
     color: #d9d2cf;
     border: none;
+    pointer-events: none;
+    user-select: none;
 }
 
 aside {
-    position: relative;
+    position: absolute;
     font-size: 36pt;
     display: flex;
     flex-direction: row;
     gap: 80px;
     font-weight: 900;
-    margin-left: 50px;
+    left: 5%;
+    bottom: 10%;
 }
 
 .stat1 .stat2 .stat3 {
@@ -188,3 +206,25 @@ aside {
 .plus {
     color: gold;
 }
+
+@media (max-width: 1281px) {
+
+    /* aside {
+    position: absolute;
+    font-size: 36pt;
+    display: flex;
+    flex-direction: row;
+    gap: 80px;
+    font-weight: 900;
+    left: 5%;
+    bottom: 20%;
+} */
+
+.coffe {
+    height: auto;
+    width: 470px;
+    
+}
+
+}
+
